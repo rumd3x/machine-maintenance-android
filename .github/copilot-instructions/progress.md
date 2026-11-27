@@ -1,8 +1,11 @@
 # Development Progress
 
-**Last Updated**: 2026-02-10
+**Last Updated**: 2026-11-27
 
 ## Recent Updates
+
+### 2026-11-27 — Play Store contact details
+- Listing sync includes the public support email and website so the Play API can validate the edit.
 
 ### 2026-02-11: Jenkins pipeline moved to Forgejo + Play listing sync
 - ✅ central release pipeline: GitHub API replaced by Forgejo (push, release, APK upload); credential `forgejo-credentials`

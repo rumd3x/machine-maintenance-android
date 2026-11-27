@@ -71,6 +71,8 @@ All documentation MUST be placed in `.github/copilot-instructions/` directory:
 
 ## Project-Specific Guidelines
 
+- For Play listing sync, keep the public support email and website in `android/app/src/main/play/`. See [Play Store publishing](copilot-instructions/play-store-publishing.md#store-listing-sync).
+
 ### Form Screen Consistency
 
 **CRITICAL**: The Add Machine and Edit Machine screens must maintain identical field structures.
